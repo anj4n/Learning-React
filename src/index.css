@@ -1,0 +1,128 @@
+
+.container{
+     border: 1px solid black;
+     box-shadow :5px 5px 5px rgba(0, 0, 0, 0.419);
+     border-radius: 7px;
+     max-width:250px;
+     
+     padding: 20px;
+     margin: 10px;
+     text-align:center;
+     display: inline-block;
+}
+
+.container .image{ 
+    max-width: 50%;
+    height: auto;
+    
+}
+
+.container .title{
+    font-style: oblique;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(219, 219, 143);
+
+}
+
+
+.box {
+    text-align: center;
+    margin-top: 50px;
+    
+    
+}
+
+.box .text{
+    font-size: 70px;
+    margin-bottom: 50px;
+}
+
+
+.box .buttons{
+    font-size: 2em;
+    margin-right: 10px;
+    background-color: rgba(0, 200, 255, 0.517);
+    border-radius: 15px;
+    color: aliceblue ;
+    height: 45px;
+    cursor:pointer;
+    
+    
+
+}
+
+.box #reset{
+    background-color: rgba(255, 0, 0, 0.662);
+}
+
+.buttons:hover{
+
+   background-color: rgb(0, 225, 255);
+    color: black;
+
+}
+
+#reset:hover{
+     background-color: rgb(255, 0, 0);
+
+}
+
+
+
+.test1{
+    border: 3px solid black;
+    border-radius: 30px;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 30px;
+    background-color: beige;
+}
+
+.testimg{
+    height: 120px;
+    width:  100px;
+    border-radius: 50px;
+
+}
+
+
+
+/* colour picker */
+
+
+.container-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid black;
+    height: 500px;
+}
+
+
+.container-selected{
+    
+
+    height: 100px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+ 
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
